@@ -1,0 +1,168 @@
+.video {
+    background: linear-gradient(
+        to top,
+        #E5D8FF,
+        #7897F5
+    );
+
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    color: transparent;
+    font-size: 40px;
+    text-align: center;
+}
+
+
+/* VIDEOS SECTION */
+
+.videos-section {
+    background: linear-gradient(
+        to bottom,
+        #ccffff,
+        #B5C7FF,
+        #FFB6DE
+    );
+    min-height: 100vh;
+    padding: 60px 6% 90px;
+    box-sizing: border-box;
+}
+
+/* VIDEOS INTRODUCTION */
+
+.videos-intro {
+    text-align: center;
+    font-size: 18px;
+    color: #51436F;
+    margin: 20px 0 45px;
+}
+
+/* DARK MODE */
+
+body.dark-mode .videos-section {
+    background: linear-gradient(
+        to bottom,
+        #24213B,
+        #333D68
+    );
+}
+
+body.dark-mode .videos-intro {
+    color: #E5D8FF;
+}
+
+/* MOBILE SCREEN */
+
+@media (max-width: 600px) {
+    .videos-title {
+        font-size: 30px;
+    }
+
+    .videos-intro {
+        font-size: 15px;
+    }
+}
+
+
+/* VIDEO GRID */
+
+.video-grid {
+    display: grid;
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* VIDEO CARD */
+
+.video-card {
+    background-color: #FFFFFF;
+
+    padding: 20px;
+    border-radius: 25px;
+
+    box-shadow: 0 10px 25px
+        rgba(76, 103, 168, 0.15);
+}
+
+/* VIDEO PLAYER */
+
+.video-card video {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+
+    border-radius: 15px;
+    background-color: #000000;
+}
+
+.video-card iframe {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+
+    border-radius: 15px;
+    background-color: #000000;
+}
+
+/* VIDEO TITLE */
+
+.video-card h2 {
+    color: #7897F5;
+    font-size: 20px;
+    margin: 18px 0 10px;
+}
+
+/* VIDEO DESCRIPTION */
+
+.video-card p {
+    color: #51436F;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* DARK MODE */
+
+body.dark-mode .video-card {
+    background-color: #35314F;
+}
+
+body.dark-mode .video-card h2 {
+    color: #B5C7FF;
+}
+
+body.dark-mode .video-card p {
+    color: #E5D8FF;
+}
+
+/* MOBILE SCREEN */
+
+@media (max-width: 600px) {
+    .video-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+.video-btn {
+    display: inline-block;
+    background-color: #7897F5;
+    color: white;
+
+    padding: 12px 25px;
+    border-radius: 30px;
+
+    text-decoration: none;
+    font-weight: bold;
+
+    transition: transform 0.3s ease;
+}
+
+.video-btn:hover {
+    transform: translateY(-5px);
+}
+
