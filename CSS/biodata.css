@@ -1,0 +1,276 @@
+/* Biodata-specific styles. Keep this stylesheet AFTER general.css. */
+.biodata-background,
+.biodata-background * { box-sizing: border-box; }
+
+.biodata-background {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    min-height: 100vh;
+    padding: 65px 6% 90px;
+    background: linear-gradient(135deg, #FADADD 0%, #E8D9FF 25%, #DCEAFF 50%, #DDF5E3 75%, #FFF0D6 100%);
+    background-size: 250% 250%;
+    animation: pastelBackground 20s ease infinite;
+}
+@keyframes pastelBackground {
+    0%, 100% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+}
+
+.bio-heading {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    margin: 0 auto 45px;
+}
+.biodata-background .biodata {
+    margin: 0 0 8px;
+    padding: 0;
+    font-size: 40px;
+    text-align: center;
+    background: linear-gradient(to right, #7897F5, #D6A8F0, #FFB6DE);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+}
+.biodata-background .bio-intro {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 0;
+    font-size: 17px;
+    line-height: 1.7;
+    color: #51436F;
+    text-align: center;
+}
+
+/* Two columns: image on left, cards on right. */
+.biodata-background .bio-layout {
+    position: relative;
+    z-index: 2;
+    display: grid;
+    grid-template-columns: minmax(220px, 320px) minmax(0, 1fr);
+    align-items: center;
+    gap: 40px;
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+.biodata-background .bio-image {
+    position: relative;
+    width: 100%;
+    max-width: 320px;
+    min-width: 0;
+    justify-self: center;
+}
+.biodata-background .photo-frame {
+    padding: 10px;
+    background: white;
+    border-radius: 35px;
+    box-shadow: 0 12px 35px rgba(76, 103, 168, .18);
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+.biodata-background .photo-frame:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 40px rgba(76, 103, 168, .25);
+}
+.biodata-background .bio-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    border-radius: 26px;
+}
+.photo-flower {
+    position: absolute;
+    font-size: 40px;
+    pointer-events: none;
+    animation: flowerFloat 4s ease-in-out infinite;
+}
+.flower-top { top: -22px; right: -16px; }
+.flower-bottom { bottom: -18px; left: -16px; animation-delay: 2s; }
+@keyframes flowerFloat {
+    0%, 100% { transform: translateY(0) rotate(-5deg); }
+    50% { transform: translateY(-12px) rotate(8deg); }
+}
+
+/* Cards: two columns within the right side. */
+.biodata-background .bio-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+    padding: 18px;
+    background: rgba(255, 255, 255, .88);
+    border: 1px solid rgba(255, 255, 255, .8);
+    border-radius: 28px;
+    box-shadow: 0 12px 35px rgba(76, 103, 168, .12);
+}
+.biodata-background .bio-card {
+    min-width: 0;
+    padding: 22px;
+    border-radius: 20px;
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+.biodata-background .bio-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(76, 103, 168, .14);
+}
+.biodata-background .bio-card h3 {
+    margin: 0 0 15px;
+    padding: 0;
+    color: #51436F;
+    font-size: 19px;
+    font-weight: 700;
+}
+.biodata-background .bio-card p {
+    margin: 8px 0;
+    padding: 0;
+    color: #333333;
+    font-size: 14px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+.hyaname { background: #F8D9EC; }
+.hyainterest { background: #E5D8FF; }
+.Personality { background: #DCEAFF; }
+.education { background: #DDF5E3; }
+.biodata-background .funfact { grid-column: 1 / -1; background: #FFF0D6; }
+.biodata-background .education p { margin-bottom: 12px; }
+.hyabox { display: flex; flex-wrap: wrap; gap: 9px; }
+.chip {
+    display: inline-block;
+    padding: 8px 13px;
+    border-radius: 25px;
+    background: rgba(255, 255, 255, .9);
+    color: #51436F;
+    font-size: 12px;
+    font-weight: 600;
+    transition: transform .3s ease, background-color .3s ease;
+}
+.chip:hover { transform: translateY(-3px); background: #F8D9EC; }
+
+/* Schedule below the entire profile area. */
+.biodata-background .schedule-section {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 1400px;
+    margin: 55px auto 0;
+    padding: 25px;
+    background: rgba(255, 255, 255, .88);
+    border: 1px solid rgba(255, 255, 255, .8);
+    border-radius: 28px;
+    box-shadow: 0 12px 35px rgba(76, 103, 168, .12);
+}
+.biodata-background .schedule-section h2 {
+    margin: 0 0 22px;
+    padding: 0;
+    color: #51436F;
+    font-size: 22px;
+    text-align: center;
+}
+.table-wrapper { width: 100%; overflow-x: auto; border-radius: 16px; }
+.biodata-background .schedule-table {
+    width: 100%;
+    min-width: 720px;
+    border-collapse: separate;
+    border-spacing: 0;
+    text-align: center;
+    border-radius: 16px;
+    overflow: hidden;
+}
+.biodata-background .schedule-table th,
+.biodata-background .schedule-table td {
+    padding: 18px 12px;
+    font-size: 14px;
+    line-height: 1.5;
+    border-right: 2px solid white;
+    border-bottom: 2px solid white;
+    overflow-wrap: anywhere;
+}
+.biodata-background .schedule-table thead th { background: #7897F5; color: white; font-weight: 700; }
+.biodata-background .schedule-table .morning-row > * { background: #D6A8F0; color: #44375C; }
+.biodata-background .schedule-table .afternoon-row > * { background: #FFB6DE; color: #633E59; }
+.biodata-background .schedule-table tbody tr:hover > * { filter: brightness(1.04); }
+
+.flower-decoration {
+    position: absolute;
+    z-index: 0;
+    font-size: 90px;
+    opacity: .35;
+    pointer-events: none;
+    animation: flowerFloat 6s ease-in-out infinite;
+}
+.flower-left { top: 110px; left: -20px; }
+.flower-right { right: 10px; bottom: 80px; animation-delay: 2s; }
+.petal-container { position: absolute; inset: 0; z-index: 1; overflow: hidden; pointer-events: none; }
+.petal { position: absolute; top: -80px; font-size: 18px; opacity: .55; animation: fallingPetal 13s linear infinite; }
+.petal:nth-child(1) { left: 5%; animation-delay: -2s; animation-duration: 12s; }
+.petal:nth-child(2) { left: 18%; animation-delay: -7s; animation-duration: 15s; }
+.petal:nth-child(3) { left: 32%; animation-delay: -4s; animation-duration: 13s; }
+.petal:nth-child(4) { left: 45%; animation-delay: -10s; animation-duration: 17s; }
+.petal:nth-child(5) { left: 60%; animation-delay: -5s; animation-duration: 14s; }
+.petal:nth-child(6) { left: 72%; animation-delay: -9s; animation-duration: 16s; }
+.petal:nth-child(7) { left: 85%; animation-delay: -3s; animation-duration: 12s; }
+.petal:nth-child(8) { left: 95%; animation-delay: -11s; animation-duration: 18s; }
+@keyframes fallingPetal {
+    0% { top: -80px; transform: translateX(0) rotate(0); opacity: 0; }
+    10% { opacity: .55; }
+    50% { transform: translateX(35px) rotate(180deg); }
+    90% { opacity: .55; }
+    100% { top: 100%; transform: translateX(-25px) rotate(360deg); opacity: 0; }
+}
+
+/* Compatible with the existing theme-toggle script in general.js/script.js. */
+body.dark-mode .biodata-background {
+    background: linear-gradient(135deg, #24213B, #333D68, #51436F, #633E61);
+    background-size: 250% 250%;
+}
+body.dark-mode .bio-intro { color: #E5D8FF; }
+body.dark-mode .biodata-background .bio-container,
+body.dark-mode .biodata-background .schedule-section { background: rgba(53, 49, 79, .92); border-color: #51436F; }
+body.dark-mode .biodata-background .hyaname { background: #633E61; }
+body.dark-mode .biodata-background .hyainterest { background: #51436F; }
+body.dark-mode .biodata-background .Personality { background: #34486C; }
+body.dark-mode .biodata-background .education { background: #1A4734; }
+body.dark-mode .biodata-background .funfact { background: #665533; }
+body.dark-mode .biodata-background .bio-card h3,
+body.dark-mode .biodata-background .bio-card p,
+body.dark-mode .biodata-background .schedule-section h2 { color: white; }
+body.dark-mode .chip { background: #35314F; color: white; }
+body.dark-mode .photo-frame { background: #51436F; }
+body.dark-mode .biodata-background .schedule-table thead th { background: #624A85; }
+body.dark-mode .biodata-background .schedule-table .morning-row > * { background: #51436F; color: white; }
+body.dark-mode .biodata-background .schedule-table .afternoon-row > * { background: #633E61; color: white; }
+
+@media (max-width: 1000px) {
+    .biodata-background .bio-layout { grid-template-columns: minmax(0, 1fr); gap: 35px; }
+    .biodata-background .bio-image { max-width: 300px; }
+    .biodata-background .bio-container { max-width: 750px; margin: 0 auto; }
+}
+@media (max-width: 600px) {
+    .biodata-background { padding: 40px 5% 60px; }
+    .bio-heading { margin-bottom: 30px; }
+    .biodata-background .biodata { font-size: 34px; }
+    .biodata-background .bio-intro { font-size: 14px; }
+    .biodata-background .bio-image { max-width: 250px; }
+    .biodata-background .bio-container { grid-template-columns: minmax(0, 1fr); padding: 12px; gap: 12px; }
+    .biodata-background .bio-card { grid-column: 1 / -1; padding: 18px; }
+    .biodata-background .bio-card h3 { font-size: 17px; }
+    .biodata-background .bio-card p { font-size: 13px; }
+    .biodata-background .schedule-section { margin-top: 35px; padding: 15px; }
+    .biodata-background .schedule-section h2 { font-size: 17px; }
+    .biodata-background .schedule-table th,
+    .biodata-background .schedule-table td { padding: 12px 8px; font-size: 12px; }
+    .flower-decoration { font-size: 55px; }
+    .petal { font-size: 14px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .biodata-background, .flower-decoration, .photo-flower, .petal { animation: none; }
+    .petal { display: none; }
+    .biodata-background .bio-card, .biodata-background .photo-frame, .chip { transition: none; }
+}
