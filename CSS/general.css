@@ -1,0 +1,226 @@
+/* ===== GENERAL STYLING ===== */
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #F8F1FF;
+    font-family: Arial, sans-serif;
+    color: #333333;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+
+/* ===== NAVIGATION BAR ===== */
+
+.navbar {
+    background: linear-gradient(
+        to right,
+        #7897F5,
+        #D6A8F0,
+        #FFB6DE
+    );
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 4%;
+}
+
+.logo {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #F8D9EC;
+}
+
+
+/* ===== GENERAL BUTTONS ===== */
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    transition: transform 0.3s ease;
+}
+
+.primary {
+    background-color: #7897F5;
+    color: white;
+}
+
+.secondary {
+    background-color: #F7C5D6;
+    color: #333333;
+}
+
+.btn:hover {
+    transform: translateY(-5px);
+}
+
+
+/* ===== DARK MODE TOGGLE ===== */
+
+.theme-toggle {
+    background-color: white;
+    color: #7897F5;
+
+    border: none;
+    border-radius: 50%;
+
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+
+    font-size: 24px;
+    cursor: pointer;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    transition: transform 0.3s ease,
+                background-color 0.3s ease;
+}
+
+.theme-toggle:hover {
+    background-color: #F8D9EC;
+    transform: rotate(20deg);
+}
+
+
+/* ===== GENERAL DARK MODE ===== */
+
+body.dark-mode {
+    background-color: #1E1B2E;
+    color: #F8F1FF;
+}
+
+/* Dark Navigation Bar */
+
+body.dark-mode .navbar {
+    background: linear-gradient(
+        to right,
+        #303A70,
+        #624A85,
+        #8A4C76
+    );
+}
+
+/* Dark Navigation Links */
+
+body.dark-mode .nav-links a {
+    color: #FFFFFF;
+}
+
+body.dark-mode .nav-links a:hover {
+    color: #FFB6DE;
+}
+
+/* Dark Headings */
+
+body.dark-mode h1 {
+    background: none;
+    -webkit-text-fill-color: #B5C7FF;
+    color: #B5C7FF;
+}
+
+/* Dark Paragraphs */
+
+body.dark-mode p {
+    color: #E5DFF5;
+}
+
+/* Dark Mode Toggle */
+
+body.dark-mode .theme-toggle {
+    background-color: #44405E;
+    color: #FFE49B;
+}
+
+
+/* ===== RESPONSIVE NAVIGATION ===== */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+}
+
+
+/* ===== ACCESSIBILITY ===== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .btn,
+    .theme-toggle {
+        transition: none;
+    }
+}
+
+
+/* ===== SHARED FOOTER ===== */
+.footer {
+    padding: 24px 6%;
+    background-color: #E8E2FF;
+    color: #333333;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.footer a {
+    color: #526DCA;
+    text-decoration: none;
+}
+
+body.dark-mode .footer {
+    background-color: #29253F;
+    color: #E5DFF5;
+}
+
+body.dark-mode .footer a {
+    color: #B5C7FF;
+}
+

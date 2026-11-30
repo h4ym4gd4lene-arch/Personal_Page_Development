@@ -1,0 +1,688 @@
+/* BIODATA PAGE */
+
+/* ===================================== */
+/* 1. BIODATA BACKGROUND AND LAYOUT */
+/* ===================================== */
+
+.biodata-background {
+    display: grid;
+
+    grid-template-columns:
+        minmax(220px, 360px)
+        minmax(0, 1fr);
+
+    align-items: center;
+    column-gap: 45px;
+    row-gap: 35px;
+
+    min-height: 500px;
+    padding: 60px 6% 90px;
+
+    background-color: #E5DFF5;
+
+    position: relative;
+    isolation: isolate;
+}
+
+.bio-intro{
+    grid-column: 1/-1;
+    margin: 0;
+    justify-self: center;
+    text-align: center;
+    font-size: 18px;
+    color: #51436F;
+}
+
+body.dark-mode .bio-intro{
+    color: #E5D8FF;
+}
+
+
+/* ===================================== */
+/* 2. BIODATA HEADING */
+/* ===================================== */
+
+.biodata-background .biodata {
+    grid-column: 1 / -1;
+
+    margin: 0;
+    font-size: 40px;
+    text-align: center;
+
+    background: linear-gradient(
+        to right,
+        #7897F5,
+        #D6A8F0,
+        #FFB6DE
+    );
+
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    color: transparent;
+}
+
+
+/* ===================================== */
+/* 3. PROFILE PICTURE */
+/* ===================================== */
+
+.bio-image {
+    grid-column: 1;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-width: 0;
+}
+
+.bio-image img {
+    display: block;
+
+    width: 100%;
+    max-width: 360px;
+    height: auto;
+
+    border-radius: 35px;
+
+    box-shadow: 0 12px 30px
+        rgba(76, 103, 168, 0.18);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+/* Picture hover effect */
+
+.bio-image img:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 16px 35px
+        rgba(76, 103, 168, 0.25);
+}
+
+/* ===================================== */
+/* 4. BIG BIODATA BOX */
+/* ===================================== */
+
+.bio-container {
+    grid-column: 2;
+    justify-self: center;
+
+    background-color: #FFFFFF;
+
+    width: 100%;
+    max-width: 950px;
+
+    padding: 25px;
+    border-radius: 25px;
+    box-sizing: border-box;
+
+    /* Arrange small boxes in two columns */
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+
+    box-shadow: 0 10px 30px
+        rgba(76, 103, 168, 0.15);
+}
+
+
+/* ===================================== */
+/* 5. ALL SMALL BIODATA BOXES */
+/* ===================================== */
+
+.hyaname,
+.hyainterest,
+.Personality,
+.education,
+.funfact {
+    padding: 20px;
+    border-radius: 15px;
+    min-width: 0;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+
+/* ===================================== */
+/* 6. NAME AND BIRTHDAY BOX */
+/* ===================================== */
+
+.hyaname {
+    background-color: #F8D9EC;
+    grid-column: 1;
+}
+
+
+/* ===================================== */
+/* 7. INTEREST BOX */
+/* ===================================== */
+
+.hyainterest {
+    background-color: #E5D8FF;
+    grid-column: 2;
+
+    display: flex;
+    flex-wrap: wrap;
+    align-content: start;
+    align-items: flex-start;
+
+    gap: 10px;
+}
+
+
+/* ===================================== */
+/* 8. INTEREST CHIPS */
+/* ===================================== */
+
+.chip {
+    display: inline-block;
+
+    background-color: #FFFFFF;
+    color: #51436F;
+
+    padding: 8px 12px;
+    border-radius: 30px;
+
+    font-size: 13px;
+    font-weight: 500;
+
+    transition:
+        transform 0.3s ease,
+        background-color 0.3s ease;
+}
+
+/* Chip hover effect */
+
+.chip:hover {
+    transform: translateY(-3px);
+    background-color: #F8D9EC;
+}
+
+
+/* ===================================== */
+/* 9. PERSONALITY BOX */
+/* ===================================== */
+
+.Personality {
+    background-color: #DCEAFF;
+    grid-column: 1;
+}
+
+
+/* ===================================== */
+/* 10. EDUCATION BOX */
+/* ===================================== */
+
+.education {
+    background-color: #CCFFCC;
+    grid-column: 2;
+}
+
+
+/* ===================================== */
+/* 11. FUN FACT BOX */
+/* ===================================== */
+
+.funfact {
+    background-color: #FFFFCC;
+
+    /* Occupies both columns */
+    grid-column: 1 / -1;
+}
+
+
+/* ===================================== */
+/* 12. BIODATA TEXT */
+/* ===================================== */
+
+.bio-container p {
+    color: #333333;
+
+    font-size: 15px;
+    line-height: 1.6;
+
+    margin: 5px 0;
+
+    overflow-wrap: break-word;
+}
+
+
+/* ===================================== */
+/* 13. SMALL BOX HOVER EFFECT */
+/* ===================================== */
+
+.hyaname:hover,
+.hyainterest:hover,
+.Personality:hover,
+.education:hover,
+.funfact:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 8px 20px
+        rgba(76, 103, 168, 0.15);
+}
+
+
+/* ===================================== */
+/* 14. TABLET RESPONSIVENESS */
+/* ===================================== */
+
+@media (max-width: 900px) {
+
+    .bio-container {
+        grid-column: 1;
+
+        width: 100%;
+        max-width: 650px;
+
+        justify-self: center;
+    }
+}
+
+
+/* ===================================== */
+/* 15. MOBILE RESPONSIVENESS */
+/* ===================================== */
+
+@media (max-width: 520px) {
+
+    .bio-container {
+        grid-template-columns: 1fr;
+
+        padding: 15px;
+        gap: 12px;
+    }
+
+    /* Stack all small boxes vertically */
+
+    .hyaname,
+    .hyainterest,
+    .Personality,
+    .education,
+    .funfact {
+        grid-column: 1;
+        padding: 15px;
+    }
+
+    .bio-container p {
+        font-size: 14px;
+    }
+
+    .chip {
+        font-size: 12px;
+        padding: 7px 12px;
+    }
+}
+
+
+/* ===================================== */
+/* 14. CLASS SCHEDULE WRAPPER */
+/* ===================================== */
+
+.table-wrapper {
+    grid-column: 1 / -1;
+
+    width: 100%;
+    min-width: 0;
+
+    overflow-x: auto;
+    border-radius: 15px;
+}
+
+
+/* ===================================== */
+/* 15. CLASS SCHEDULE TABLE */
+/* ===================================== */
+
+.schedule-table {
+    width: 100%;
+    min-width: 700px;
+
+    margin: 0;
+
+    border-collapse: separate;
+    border-spacing: 0;
+
+    border: 1px solid #7897F5;
+    border-radius: 15px;
+
+    overflow: hidden;
+
+    box-shadow: 0 8px 25px
+        rgba(120, 151, 245, 0.2);
+
+    text-align: center;
+}
+
+
+/* ===================================== */
+/* 16. TABLE CELLS */
+/* ===================================== */
+
+.schedule-table th {
+    padding: 18px 12px;
+
+    font-size: 15px;
+    font-weight: 500;
+
+    border: none;
+    border-right: 1px solid white;
+    border-bottom: 1px solid white;
+
+    overflow-wrap: break-word;
+
+    transition: filter 0.3s ease;
+}
+
+
+/* ===================================== */
+/* 17. TABLE MAIN TITLE */
+/* ===================================== */
+
+.schedule-table tr:first-child th {
+    background-color: #7897F5;
+    color: white;
+
+    font-size: 20px;
+    font-weight: bold;
+
+    padding: 22px;
+    letter-spacing: 1px;
+}
+
+
+/* ===================================== */
+/* 18. DAYS OF THE WEEK */
+/* ===================================== */
+
+.schedule-table tr:nth-child(2) th {
+    background-color: #7897F5;
+    color: white;
+
+    font-weight: bold;
+}
+
+
+/* ===================================== */
+/* 19. MORNING CLASSES */
+/* ===================================== */
+
+.schedule-table tr:nth-child(3) th {
+    background-color: #D6A8F0;
+    color: #44375C;
+}
+
+
+/* ===================================== */
+/* 20. AFTERNOON CLASSES */
+/* ===================================== */
+
+.schedule-table tr:nth-child(4) th {
+    background-color: #FFB6DE;
+    color: #633E59;
+}
+
+
+/* ===================================== */
+/* 21. TABLE HOVER EFFECT */
+/* ===================================== */
+
+.schedule-table tr:hover th {
+    filter: brightness(1.05);
+}
+
+
+/* ===================================== */
+/* 22. DARK MODE BACKGROUND */
+/* ===================================== */
+
+body.dark-mode .biodata-background {
+    background: linear-gradient(
+        to bottom,
+        #24213B,
+        #333D68
+    );
+}
+
+
+/* ===================================== */
+/* 23. DARK MODE HEADING */
+/* ===================================== */
+
+body.dark-mode .biodata-background .biodata {
+    background: linear-gradient(
+        to right,
+        #B5C7FF,
+        #D6A8F0,
+        #FFB6DE
+    );
+
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+
+/* ===================================== */
+/* 24. DARK MODE BIG BIODATA BOX */
+/* ===================================== */
+
+body.dark-mode .bio-container {
+    background-color: #35314F;
+
+    box-shadow: 0 10px 30px
+        rgba(0, 0, 0, 0.25);
+}
+
+
+/* ===================================== */
+/* 25. DARK MODE SMALL BOXES */
+/* ===================================== */
+
+body.dark-mode .hyaname {
+    background-color: #633E61;
+}
+
+body.dark-mode .hyainterest {
+    background-color: #51436F;
+}
+
+body.dark-mode .Personality {
+    background-color: #34486C;
+}
+
+body.dark-mode .education {
+    background-color: #1A4734;
+}
+
+body.dark-mode .funfact {
+    background-color: #665533;
+}
+
+
+/* ===================================== */
+/* 26. DARK MODE TEXT */
+/* ===================================== */
+
+body.dark-mode .bio-container p {
+    color: #FFFFFF;
+}
+
+
+/* ===================================== */
+/* 27. DARK MODE INTEREST CHIPS */
+/* ===================================== */
+
+body.dark-mode .chip {
+    background-color: #35314F;
+    color: #FFFFFF;
+}
+
+body.dark-mode .chip:hover {
+    background-color: #633E61;
+}
+
+
+/* ===================================== */
+/* 28. DARK MODE PROFILE PICTURE */
+/* ===================================== */
+
+body.dark-mode .bio-image img {
+    box-shadow: 0 12px 30px
+        rgba(0, 0, 0, 0.35);
+}
+
+
+/* ===================================== */
+/* 29. DARK MODE TABLE */
+/* ===================================== */
+
+body.dark-mode .schedule-table {
+    border-color: #624A85;
+
+    box-shadow: 0 8px 25px
+        rgba(0, 0, 0, 0.25);
+}
+
+/* Table title and weekdays */
+
+body.dark-mode .schedule-table tr:first-child th,
+body.dark-mode .schedule-table tr:nth-child(2) th {
+    background-color: #624A85;
+    color: #FFFFFF;
+}
+
+/* Morning classes */
+
+body.dark-mode .schedule-table tr:nth-child(3) th {
+    background-color: #51436F;
+    color: #FFFFFF;
+}
+
+/* Afternoon classes */
+
+body.dark-mode .schedule-table tr:nth-child(4) th {
+    background-color: #633E61;
+    color: #FFFFFF;
+}
+
+
+/* ===================================== */
+/* 30. TABLET RESPONSIVENESS */
+/* ===================================== */
+
+@media (max-width: 900px) {
+
+    .biodata-background {
+        grid-template-columns: 1fr;
+
+        padding: 45px 5% 65px;
+        gap: 25px;
+    }
+
+    /* All sections use one column */
+
+    .biodata-background .biodata,
+    .bio-image,
+    .bio-container,
+    .table-wrapper {
+        grid-column: 1;
+    }
+
+    /* Profile picture */
+
+    .bio-image img {
+        max-width: 320px;
+    }
+
+    /* Biodata information */
+
+    .bio-container {
+        width: 100%;
+        max-width: 500px;
+
+        justify-self: center;
+    }
+
+    /* Table */
+
+    .table-wrapper {
+        width: 100%;
+    }
+}
+
+
+/* ===================================== */
+/* 31. MOBILE RESPONSIVENESS */
+/* ===================================== */
+
+@media (max-width: 520px) {
+
+    /* Biodata background */
+
+    .biodata-background {
+        padding: 35px 5% 50px;
+        gap: 25px;
+    }
+
+    /* Heading */
+
+    .biodata-background .biodata {
+        font-size: 30px;
+    }
+
+    /* Profile picture */
+
+    .bio-image img {
+        max-width: 270px;
+        border-radius: 25px;
+    }
+
+    /* Big biodata box */
+
+    .bio-container {
+        width: 100%;
+        padding: 15px;
+
+        gap: 12px;
+        border-radius: 20px;
+    }
+
+    /* Small biodata boxes */
+
+    .bio-container > div {
+        padding: 15px 18px;
+    }
+
+    /* Biodata text */
+
+    .bio-container p {
+        font-size: 14px;
+    }
+
+    /* Interest chips */
+
+    .chip {
+        padding: 7px 12px;
+        font-size: 12px;
+    }
+
+    /* Schedule table */
+
+    .schedule-table th {
+        padding: 10px 7px;
+        font-size: 12px;
+    }
+
+    .schedule-table tr:first-child th {
+        font-size: 16px;
+        padding: 16px;
+    }
+}

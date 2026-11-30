@@ -1,0 +1,233 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset=UTF-8>
+    <meta name=viewport content="width=device-width,initial-scale=1">
+    <title>My Portfolio</title>
+    <link rel=stylesheet href=CSS/general.css>
+    <link rel=stylesheet href=CSS/portfolio.css>
+</head>
+
+<body>
+    <header>
+        <nav class=navbar><a href=index.html class=logo>BI24110271 ✿</a>
+            <div class=nav-links><a href=index.html>HOME</a> <a href=biodata.html>BIODATA</a> <a href=portfolio.html>PORTFOLIO</a> <a href=video.html>VIDEOS</a> <a href=comments.html>COMMENTS</a></div><button class=theme-toggle aria-label="Switch to dark mode">☾</button>
+        </nav>
+    </header>
+    <main class=portfolio-section>
+        <h1 class=portfolio>PORTFOLIO</h1>
+        <p class=portfolio-intro>A collection of my creative works, projects, and ideas ♡</p>
+        <div class=portfolio-grid>
+            <div class=portfolio-card>
+                <div class=portfolio-image><img src=Images/Photograpghy/Photography.jpg alt=Photography></div>
+                <h2>Photography</h2>
+                <p>Moments captured through my lens.</p><button class=view-btn onclick='toggleProjects("photography")'>View Projects</button>
+            </div>
+            <div id=photography class=project-gallery role=dialog aria-modal=true aria-label="Photography Projects"><button class=close-gallery onclick=closeProjects() aria-label="Close Gallery">&times;</button>
+                <h2>My Photography Projects</h2>
+                <div class=project-item><img src=Images/Photograpghy/Hamster.png alt=Hamster>
+                    <h3>Hamster</h3>
+                </div>
+                <div class=project-item><img src=Images/Photograpghy/Duck.png alt="Duck picture">
+                    <h3>Ducks</h3>
+                </div>
+                <div class=project-item><img src=Images/Photograpghy/Wedding.png alt=Wedding>
+                    <h3>Wedding Dress</h3>
+                </div>
+                <div class=project-item><img src="Images/Photograpghy/Basic Photography  (1).png" alt=Chess>
+                    <h3>Chess</h3>
+                </div>
+                <div class=project-item><img src="Images/Photograpghy/Basic Photography  (2).png" alt="Surf Boards at the Beach">
+                    <h3>Surf Boards at the Beach</h3>
+                </div>
+                <div class=project-item><img src="Images/Photograpghy/Basic Photography  (3).png" alt="Close up of a Flower">
+                    <h3>Close up of a Flower</h3>
+                </div>
+                <div class=project-item><img src="Images/Photograpghy/Basic Photography  (4).png" alt="Door Knob">
+                    <h3>Door Knob</h3>
+                </div>
+                <div class=project-item><img src="Images/Photograpghy/Basic Photography  (5).png" alt="Picture of two Girls">
+                    <h3>Picture of two Girls</h3>
+                </div>
+                <div class=project-item><img src="Images/Photograpghy/Basic Photography .png" alt="Shoes by the Beach">
+                    <h3>Shoes by the Beach</h3>
+                </div>
+            </div>
+            <div class=portfolio-card>
+                <div class=portfolio-image><img src=Images/Drawing/Illustration.jpg alt=Illustration></div>
+                <h2>Digital Illustration</h2>
+                <p>A collection of my drawings and artwork.</p><button class=view-btn onclick='toggleProjects("illustration")'>View Projects</button>
+            </div>
+            <div id=illustration class=project-gallery role=dialog aria-modal=true aria-label="Illustration Projects"><button class=close-gallery onclick=closeProjects() aria-label="Close gallery">&times;</button>
+                <h2>My Illustration Projects</h2>
+                <div class=project-item><img src=Images/Drawing/Birthday.jpg alt="Birthday Art">
+                    <h3>Birthday Art</h3>
+                </div>
+                <div class=project-item><img src=Images/Drawing/Sky.jpg alt="Sky Children Fan Art">
+                    <h3>Sky Children Fan Art</h3>
+                </div>
+                <div class=project-item><img src=Images/Drawing/Water.png alt="Water Girl">
+                    <h3>Water Girl</h3>
+                </div>
+                <div class=project-item><img src=Images/Drawing/Girl.png alt=Girl>
+                    <h3>Girl</h3>
+                </div>
+                <div class=project-item><img src=Images/Drawing/CC.jpg alt="Cyber Crime Art">
+                    <h3>Cyber Crime Art</h3>
+                </div>
+                <div class=project-item><img src="Images/Drawing/Chiikawa OC1.jpg" alt="Chiikawa OC1">
+                    <h3>Chiikawa OC1</h3>
+                </div>
+                <div class=project-item><img src="Images/Drawing/Chiikawa OC2.jpg" alt="Chiikawa OC2">
+                    <h3>Chiikawa OC2</h3>
+                </div>
+                <div class=project-item><img src="Images/Drawing/Girl with her Dog Art.jpg" alt="Girl with her Dog Art">
+                    <h3>Girl with her Dog Art</h3>
+                </div>
+                <div class=project-item><img src="Images/Drawing/Simple Sketch of a Girl.jpg" alt="Simple Sketch of a Girl">
+                    <h3>Simple Sketch of a Girl</h3>
+                </div>
+            </div>
+            <div class=portfolio-card>
+                <div class=portfolio-image><img src="Images/Drawing/Sungai Tanaki/1.png" alt=Storybook></div>
+                <h2>Storybook</h2>
+                <p>Bringing stories to life through illustrations.</p><button class=view-btn onclick='toggleProjects("Story Book")'>View Projects</button>
+            </div>
+            <div id="Story Book" class=project-gallery role=dialog aria-modal=true aria-label="Storybook Project"><button class=close-gallery onclick=closeProjects() aria-label="Close gallery">&times;</button>
+                <h2>My Story Book Illustration</h2>
+                <div class=project-item><img src="Images/Drawing/Sungai Tanaki/4.png" alt="Page 4">
+                    <h3>Page 1</h3>
+                </div>
+                <div class=project-item><img src="Images/Drawing/Sungai Tanaki/5.png" alt="Page 5">
+                    <h3>Page 2</h3>
+                </div>
+                <div class=project-item><img src="Images/Drawing/Sungai Tanaki/6.png" alt="Page 6">
+                    <h3>Page 3</h3>
+                </div>
+                <div class=project-item><img src="Images/Drawing/Sungai Tanaki/7.png" alt="Page 7">
+                    <h3>Page 4</h3>
+                </div>
+                <div class=project-item><img src="Images/Drawing/Sungai Tanaki/8.png" alt="Page 8">
+                    <h3>Page 5</h3>
+                </div>
+                <div class=project-item><img src="Images/Drawing/Sungai Tanaki/9.png" alt="Page 9">
+                    <h3>Page 6</h3>
+                </div>
+                <div class=project-item><img src="Images/Drawing/Sungai Tanaki/10.png" alt="Page 10">
+                    <h3>Page 7</h3>
+                </div>
+                <div class=project-item><img src="Images/Drawing/Sungai Tanaki/11.png" alt="Page 8">
+                    <h3>Page 8</h3>
+                </div>
+                <div class=project-item><img src="Images/Drawing/Sungai Tanaki/12.png" alt="Page 9">
+                    <h3>Page 9</h3>
+                </div>
+                <div class=project-item><img src="Images/Drawing/Sungai Tanaki/13.png" alt="Page 10">
+                    <h3>Page 10</h3>
+                </div>
+                <div class=project-item><img src="Images/Drawing/Sungai Tanaki/14.png" alt="Page 11">
+                    <h3>Page 11</h3>
+                </div>
+                <div class=project-item><img src="Images/Drawing/Sungai Tanaki/15.png" alt="Page 12">
+                    <h3>Page 12</h3>
+                </div>
+            </div>
+            <div class=portfolio-card>
+                <div class=portfolio-image><img src="Images/Graphic Design/graphdes.jpg" alt="Graphic Design"></div>
+                <h2>Graphic Design</h2>
+                <p>Posters, layouts, and creative designs.</p><button class=view-btn onclick='toggleProjects("Graphic Design")'>View Projects</button>
+            </div>
+            <div id="Graphic Design" class=project-gallery role=Dialog aria-modal=true aria-label="Graphic Design Project"><button class=close-gallery onclick=closeProjects() aria-label="Close Gallery">&times;</button>
+                <h2>My Graphic Designs</h2>
+                <div class=project-item><img src="Images/Graphic Design/Task 1 - Surreal Landscape.jpg" alt="Web Design">
+                    <h3>Surreal Landscape</h3>
+                </div>
+                <div class=project-item><img src="Images/Graphic Design/Task 2 - Poster of Humanity.jpg" alt="Poster of Humanity">
+                    <h3>Poster of Humanity</h3>
+                </div>
+                <div class=project-item><img src="Images/Graphic Design/Cyber Crimes.png" alt="Cyber Crimes Poster">
+                    <h3>Cyber Crimes Poster</h3>
+                </div>
+                <div class=project-item><img src="Images/Graphic Design/e.png" alt="Phsycal Transmission Media">
+                    <h3>Phsycal Transmission Media</h3>
+                </div>
+                <div class=project-item><img src="Images/Graphic Design/INTROCTION TO BIG DATA.png" alt="Big Data Poster">
+                    <h3>Big Data Poster</h3>
+                </div>
+                <div class=project-item><img src="Images/Graphic Design/WAYS TO MAKE HINOMPUKA.png" alt="Hinompuka Poster">
+                    <h3>Hinompuka Poster</h3>
+                </div>
+                <div class=project-item><img src="Images/Graphic Design/Untitled design.png" alt="Abstract Piece">
+                    <h3>Abstract Piece</h3>
+                </div>
+                <div class=project-item><img src="Images/Graphic Design/7 Steps to Hand Hygiene.png" alt="7 Steps to Hand Hygiene Poster">
+                    <h3>7 Steps to Hand Hygiene Poster</h3>
+                </div>
+            </div>
+            <div class=portfolio-card>
+                <div class=portfolio-image><img src=Images/AppandWeb/cat.jpg alt="Web and Application Design"></div>
+                <h2>Web & Application Design</h2>
+                <p>Websites and interactive application designs.</p><button class=view-btn onclick='toggleProjects("Web&App Design")'>View Projects</button>
+            </div>
+            <div id="Web&App Design" class=project-gallery role=Dialog aria-modal=true aria-label="Web and Application Design Projects"><button class=close-gallery onclick=closeProjects() aria-label="Close gallery">&times;</button>
+                <h2>My Web & Application Designs</h2>
+                <div class=project-item><img src=Images/AppandWeb/Juice.png alt="Penny Juice Redesign">
+                    <h3>Penny Juice Redesign</h3>
+                </div>
+                <div class=project-item><img src=Images/AppandWeb/11.png alt="Mindforge Challenges Page Design">
+                    <h3>Mindforge Challenges Page Design</h3>
+                </div>
+                <div class=project-item><img src=Images/AppandWeb/12.png alt="Mindforge Rewards Page Design">
+                    <h3>Mindforge Rewards page Design</h3>
+                </div>
+                <div class=project-item><img src=Images/AppandWeb/18.png alt="MindForge Groupchat Page Design">
+                    <h3>MindForge Groupchat Page Design</h3>
+                </div>
+                <div class=project-item><img src=Images/AppandWeb/cafe.png alt="Cafe App Design">
+                    <h3>Cafe App Design</h3>
+                </div>
+            </div>
+            <div class=portfolio-card>
+                <div class=portfolio-image><img src="Images/Modelling/Instagram.jpg" alt=Animation></div>
+                <h2>3D Modelling</h2>
+                <p>Bringing characters and ideas into motion.</p><button class=view-btn onclick='toggleProjects("Animation")'>View Projects</button>
+            </div>
+            <div id=Animation class=project-gallery role=Dialog aria-modal=true aria-label="Animation Projects"><button class=close-gallery onclick=closeProjects() aria-label="Close gallery">&times;</button>
+                <h2>3D Models that I've Done</h2>
+                <div class=project-item><img src=Images/Modelling/Bedroom.jpg alt="Isometric Bedroom 3D Model">
+                    <h3>Isometric Bedroom 3D Model</h3>
+                </div>
+                <div class=project-item><img src=Images/Modelling/Boat.png alt="Boat Artifact 3D Model">
+                    <h3>Boat Artifact 3D Model</h3>
+                </div>
+                <div class=project-item><img src="Images/Modelling/Mao Mao.png" alt="Mao Mao 3D Model">
+                    <h3>Mao Mao 3D Model</h3>
+                </div>
+                <div class=project-item><img src="Images/Modelling/Blue Jay.png" alt="Blue Jay 3D Model">
+                    <h3>Blue Jay 3D Model</h3>
+                </div>
+                <div class=project-item><img src=Images/Modelling/Mushroom.png alt="Mushroom House 3D Model">
+                    <h3>Mushroom House 3D Model</h3>
+                </div>
+                <div class=project-item><img src=Images/Modelling/Totoro.png alt=Totoro>
+                    <h3>Totoro 3D Model</h3>
+                </div>
+                <div class=project-item><img src=Images/Modelling/Tank.png alt=Tank>
+                    <h3>Tank 3D Model</h3>
+                </div>
+            </div>
+        </div>
+    </main>
+    <div id=portfolio-overlay class=portfolio-overlay></div>
+    <div id=image-lightbox class=image-lightbox role=dialog aria-modal=true aria-label="Enlarged project image"><button class=close-lightbox onclick=closeImage() aria-label="Close image">&times;</button> <img id=lightbox-img src="" alt="">
+        <p id=lightbox-caption></p>
+    </div>
+    <footer class=footer>
+        <div class="container footer-content"><span>© 2026 Hya · Made with ♡ and creativity</span> <a href=index.html>Back to home ↑</a></div>
+    </footer>
+    <script src=Javascript/portfolio.js></script>
+    <script src=Javascript\script.js></script>
+</body>
+
+</html>
